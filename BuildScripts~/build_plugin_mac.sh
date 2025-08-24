@@ -17,7 +17,7 @@ brew install cmake
 
 # Download LibWebRTC 
 curl -L $LIBWEBRTC_DOWNLOAD_URL > webrtc.zip
-unzip -d $SOLUTION_DIR/webrtc webrtc.zip 
+unzip -o -q -d $SOLUTION_DIR/webrtc webrtc.zip 
 
 # Remove old dylib file
 rm -rf "$DYLIB_FILE"
